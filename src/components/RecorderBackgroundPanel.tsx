@@ -267,6 +267,14 @@ export const RecorderBackgroundPanel: React.FC<RecorderBackgroundPanelProps> = (
               {diagnostics.contextState === 'running' ? 'In esecuzione' : 'Pronto'}
             </strong>
           </span>
+          {typeof window !== 'undefined' && '__TAURI_INTERNALS__' in window && (
+            <>
+              <span aria-hidden="true">·</span>
+              <span>
+                Runtime: <strong className="text-cyan-400">Desktop Tauri (Tray attiva)</strong>
+              </span>
+            </>
+          )}
         </div>
       </div>
     </section>

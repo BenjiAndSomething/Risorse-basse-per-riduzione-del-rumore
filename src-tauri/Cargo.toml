@@ -1,0 +1,23 @@
+[package]
+name = "voxpura"
+version = "0.1.0"
+description = "Riduzione del rumore di sottofondo dal microfono in tempo reale senza alterare la voce naturale"
+authors = ["VoxPura"]
+edition = "2021"
+
+[lib]
+name = "voxpura_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = ["tray-icon"] }
+
+[profile.release]
+panic = "abort"
+codegen-units = 1
+lto = true
+opt-level = "s"
+strip = true
