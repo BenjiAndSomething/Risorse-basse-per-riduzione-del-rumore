@@ -1,0 +1,6 @@
+{
+  "name": "VoxPura",
+  "description": "Riduzione del rumore di sottofondo in tempo reale per microfono con filtraggio frequenze, controllo input/output e basso consumo in background.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}
